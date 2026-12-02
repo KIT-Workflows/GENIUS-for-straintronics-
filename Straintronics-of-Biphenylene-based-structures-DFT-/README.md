@@ -117,7 +117,7 @@ This notebook generates the following Figures:
 1-Band structure + DOS for the relaxed geometry of 2D sheet:
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/sheet/bands_0_unitcell.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/sheet/bands_0_unitcell.png" width="900">
 </p>
 
 <p align="center">
@@ -127,7 +127,7 @@ This notebook generates the following Figures:
 2-Band structure + DOS for the relaxed geometries of Armchair and Zigzag Nanotubes:
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/tube/armchair/bands_0_tube_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/tube/armchair/bands_0_tube_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -135,7 +135,7 @@ This notebook generates the following Figures:
 </p>
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/tube/zigzag/bands_0_tube_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/tube/zigzag/bands_0_tube_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -145,7 +145,7 @@ This notebook generates the following Figures:
 3-Band structure + DOS for the relaxed geometries of Armchair and Zigzag Nanoribbons:
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/ribbon/armchair/bands_0_ribbon_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/ribbon/armchair/bands_0_ribbon_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -153,7 +153,7 @@ This notebook generates the following Figures:
 </p>
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/ribbon/zigzag/bands_0_ribbon_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/ribbon/zigzag/bands_0_ribbon_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -164,7 +164,7 @@ This notebook generates the following Figures:
 
 4.1-Armchair and zigzag strain for the 2D sheet:
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/sheet/bands_strain_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/sheet/bands_strain_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -172,7 +172,7 @@ This notebook generates the following Figures:
 </p>
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/sheet/bands_strain_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/sheet/bands_strain_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -181,7 +181,7 @@ This notebook generates the following Figures:
 
 4.2-Armchair and zigzag compression for the 2D sheet:
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/sheet/bands_compress_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/sheet/bands_compress_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -189,7 +189,7 @@ This notebook generates the following Figures:
 </p>
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/sheet/bands_compress_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/sheet/bands_compress_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -198,7 +198,7 @@ This notebook generates the following Figures:
 
 4.3-Strain and compression for Armchair nanotube:
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/tube/armchair/bands_tube_strain_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/tube/armchair/bands_tube_strain_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -206,7 +206,7 @@ This notebook generates the following Figures:
 </p>
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/tube/armchair/bands_tube_compress_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/tube/armchair/bands_tube_compress_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -215,7 +215,7 @@ This notebook generates the following Figures:
 
 4.4-Strain and compression for Zigzag nanotube:
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/tube/zigzag/bands_tube_strain_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/tube/zigzag/bands_tube_strain_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -223,7 +223,7 @@ This notebook generates the following Figures:
 </p>
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/tube/zigzag/bands_tube_compress_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/tube/zigzag/bands_tube_compress_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -232,7 +232,7 @@ This notebook generates the following Figures:
 
 4.5-Strain and compression for Armchair ribbon:
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/ribbon/armchair/bands_ribbon_strain_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/ribbon/armchair/bands_ribbon_strain_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -240,7 +240,7 @@ This notebook generates the following Figures:
 </p>
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/ribbon/armchair/bands_ribbon_compress_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/ribbon/armchair/bands_ribbon_compress_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -249,7 +249,7 @@ This notebook generates the following Figures:
 
 4.6-Strain and compression for Zigzag nanoribbon:
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/ribbon/zigzag/bands_ribbon_strain_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/ribbon/zigzag/bands_ribbon_strain_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -257,7 +257,7 @@ This notebook generates the following Figures:
 </p>
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/ribbon/zigzag/bands_ribbon_compress_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/ribbon/zigzag/bands_ribbon_compress_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -269,7 +269,7 @@ This notebook generates the following Figures:
 5.1-Armchair chirality:
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/bands_dimension_reduction_armchair.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/bands_dimension_reduction_armchair.png" width="900">
 </p>
 
 <p align="center">
@@ -279,7 +279,7 @@ This notebook generates the following Figures:
 5.2-Zigzag chirality:
 
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/bands_dimension_reduction_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/bands_dimension_reduction_zigzag.png" width="900">
 </p>
 
 <p align="center">
@@ -288,7 +288,7 @@ This notebook generates the following Figures:
 
 6-Some specific cases of interest that are specified in the Results section in the thesis, for example:
 <p align="center">
-  <img src="./AIMS-run/figures/figuras_quali/tube/zigzag/bands_12_tube_zigzag.png" width="900">
+  <img src="./GENIUS-for-straintronics-/Straintronics-of-Biphenylene-based-structures-DFT-/AIMS-run/figures/figuras_quali/tube/zigzag/bands_12_tube_zigzag.png" width="900">
 </p>
 
 <p align="center">
