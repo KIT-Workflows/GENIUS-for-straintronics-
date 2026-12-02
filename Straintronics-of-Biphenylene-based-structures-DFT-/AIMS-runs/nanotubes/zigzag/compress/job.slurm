@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #SBATCH -n 44
-#SBATCH --job-name BPN_NT_armchair_compression
+#SBATCH --job-name BPN_NT_zigzag-compresssion
 #SBATCH --nodes 1
 #SBATCH --partition par48-x
 #SBATCH -o out.txt
@@ -19,4 +19,4 @@ module load intel
 module load mpi
 module load python
 
-/opt/anaconda3/2023.07/bin/python3 -u aims-compress-armchair.py
+/opt/anaconda3/2023.07/bin/python3 -u aims-compress-zigzag.py
